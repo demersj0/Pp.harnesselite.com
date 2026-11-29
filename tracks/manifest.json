@@ -2220,6 +2220,21 @@
     ],
     "DEP": [
       {
+        "path": "samples/2026-11-29/DEP/DEP_LeadThreatIndex_20261129.pdf",
+        "date": "2026-11-29",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
+        "path": "samples/2026-11-29/DEP/Racecards_Intelligence_Report_20261129_Readable_v18_DEP.pdf",
+        "date": "2026-11-29",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-11-29/DEP/TipSheet_DEP_20261129.html",
+        "date": "2026-11-29",
+        "label": "Tip Sheet"
+      },
+      {
         "path": "tracks/DEP/20261018-DEP-teasertip.html",
         "date": "2026-10-18",
         "label": "Teaser Tip"
