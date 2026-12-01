@@ -712,6 +712,11 @@
         "path": "tracks/BTVA/20261128-BTVA-teasertip.html",
         "date": "2026-11-28",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/BTVA/20261202-BTVA-teasertip.html",
+        "date": "2026-12-02",
+        "label": "Teaser Tip"
       }
     ],
     "CBRN": [
@@ -2231,6 +2236,11 @@
         "path": "tracks/DD/20261201-DD-teasertip.html",
         "date": "2026-12-01",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DD/20261202-DD-teasertip.html",
+        "date": "2026-12-02",
+        "label": "Teaser Tip"
       }
     ],
     "DEP": [
@@ -2627,6 +2637,11 @@
         "path": "tracks/DTN/20261201-DTN-teasertip.html",
         "date": "2026-12-01",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DTN/20261202-DTN-teasertip.html",
+        "date": "2026-12-02",
+        "label": "Teaser Tip"
       }
     ],
     "FLMD": [
@@ -2993,6 +3008,11 @@
       {
         "path": "tracks/FLMD/20261129-FLMD-teasertip.html",
         "date": "2026-11-29",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/FLMD/20261202-FLMD-teasertip.html",
+        "date": "2026-12-02",
         "label": "Teaser Tip"
       }
     ],
@@ -5512,6 +5532,11 @@
         "path": "tracks/MEA/20261128-MEA-teasertip.html",
         "date": "2026-11-28",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MEA/20261202-MEA-teasertip.html",
+        "date": "2026-12-02",
+        "label": "Teaser Tip"
       }
     ],
     "MR": [
@@ -6123,6 +6148,11 @@
       {
         "path": "tracks/MR/20261201-MR-teasertip.html",
         "date": "2026-12-01",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MR/20261202-MR-teasertip.html",
+        "date": "2026-12-02",
         "label": "Teaser Tip"
       }
     ],
@@ -7102,6 +7132,11 @@
       {
         "path": "tracks/NFLD/20261201-NFLD-teasertip.html",
         "date": "2026-12-01",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/NFLD/20261202-NFLD-teasertip.html",
+        "date": "2026-12-02",
         "label": "Teaser Tip"
       }
     ],
@@ -11016,6 +11051,11 @@
       {
         "path": "tracks/YR/20261201-YR-teasertip.html",
         "date": "2026-12-01",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/YR/20261202-YR-teasertip.html",
+        "date": "2026-12-02",
         "label": "Teaser Tip"
       }
     ]
