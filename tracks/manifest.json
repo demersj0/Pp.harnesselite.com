@@ -624,6 +624,21 @@
         "label": "Tip Sheet"
       },
       {
+        "path": "samples/2026-12-02/BTVA/BTVA_LeadThreatIndex_20261202.pdf",
+        "date": "2026-12-02",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
+        "path": "samples/2026-12-02/BTVA/Racecards_Intelligence_Report_20261202_Readable_v18_BTVA.pdf",
+        "date": "2026-12-02",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-12-02/BTVA/TipSheet_BTVA_20261202.html",
+        "date": "2026-12-02",
+        "label": "Tip Sheet"
+      },
+      {
         "path": "tracks/BTVA/20261017-BTVA-teasertip.html",
         "date": "2026-10-17",
         "label": "Teaser Tip"
