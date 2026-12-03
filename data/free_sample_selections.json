@@ -1828,6 +1828,65 @@
           "sha256": "fa6063705ec826d0f02debc34ab91e44ece2276b75dfa25d6be59559d3c50a1e"
         }
       ]
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "track": "BTVA",
+      "track_name": "Batavia Downs",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-03/TipSheet_BTVA_20261203.html",
+          "source_path": "2026-12-03/TipSheet_BTVA_20261203.html",
+          "source_blob_sha": "556097768f6f082fa4c0c7a84efad61d251d285c"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-03/BTVA_LeadThreatIndex_20261203.pdf",
+          "source_path": "2026-12-03/BTVA_LeadThreatIndex_20261203.pdf",
+          "source_blob_sha": "e005b0a202afc935b483d45426b38778fe8e0fcd"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-03/Racecards_Intelligence_Report_20261203_Readable_v18_BTVA.pdf",
+          "source_path": "2026-12-03/Racecards_Intelligence_Report_20261203_Readable_v18_BTVA.pdf",
+          "source_blob_sha": "e94f020d4d285ca26b12423ed9dca62864139611"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-03/index.html",
+      "source_commit": "7fffdb368cbcd9f73e6a75b2347012ede3c22616",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-03/BTVA/TipSheet_BTVA_20261203.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-03/BTVA/TipSheet_BTVA_20261203.html",
+          "public_path": "samples/2026-12-03/BTVA/TipSheet_BTVA_20261203.html",
+          "source_path": "2026-12-03/TipSheet_BTVA_20261203.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-03/TipSheet_BTVA_20261203.html",
+          "source_blob_sha": "556097768f6f082fa4c0c7a84efad61d251d285c",
+          "sha256": "98a00b97fa1f034f0a2a319506b76a9e650622fb1bdac65a5ebd7d3c41f78877"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-03/BTVA/BTVA_LeadThreatIndex_20261203.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-03/BTVA/BTVA_LeadThreatIndex_20261203.pdf",
+          "public_path": "samples/2026-12-03/BTVA/BTVA_LeadThreatIndex_20261203.pdf",
+          "source_path": "2026-12-03/BTVA_LeadThreatIndex_20261203.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-03/BTVA_LeadThreatIndex_20261203.pdf",
+          "source_blob_sha": "e005b0a202afc935b483d45426b38778fe8e0fcd",
+          "sha256": "fc83ed334e4e539c77234bb60f83cca6ddab8847629752722e29f709cccd4f09"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-03/BTVA/Racecards_Intelligence_Report_20261203_Readable_v18_BTVA.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-03/BTVA/Racecards_Intelligence_Report_20261203_Readable_v18_BTVA.pdf",
+          "public_path": "samples/2026-12-03/BTVA/Racecards_Intelligence_Report_20261203_Readable_v18_BTVA.pdf",
+          "source_path": "2026-12-03/Racecards_Intelligence_Report_20261203_Readable_v18_BTVA.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-03/Racecards_Intelligence_Report_20261203_Readable_v18_BTVA.pdf",
+          "source_blob_sha": "e94f020d4d285ca26b12423ed9dca62864139611",
+          "sha256": "c325367ab3eb0712bbfa566a5f698fb5763e8a3558b8156f0089659a0b49761e"
+        }
+      ]
     }
   }
 }
