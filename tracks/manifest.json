@@ -8020,6 +8020,21 @@
         "label": "Tip Sheet"
       },
       {
+        "path": "samples/2026-12-04/PHL/PHL_LeadThreatIndex_20261204.pdf",
+        "date": "2026-12-04",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
+        "path": "samples/2026-12-04/PHL/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+        "date": "2026-12-04",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-12-04/PHL/TipSheet_PHL_20261204.html",
+        "date": "2026-12-04",
+        "label": "Tip Sheet"
+      },
+      {
         "path": "tracks/PHL/20261015-PHL-teasertip.html",
         "date": "2026-10-15",
         "label": "Teaser Tip"
