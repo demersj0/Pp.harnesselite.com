@@ -1887,6 +1887,65 @@
           "sha256": "c325367ab3eb0712bbfa566a5f698fb5763e8a3558b8156f0089659a0b49761e"
         }
       ]
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "track": "PHL",
+      "track_name": "Harrah's Philadelphia",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-04/TipSheet_PHL_20261204.html",
+          "source_path": "2026-12-04/TipSheet_PHL_20261204.html",
+          "source_blob_sha": "e2a4a65f0580852daab76aa5b6a65860a47effa3"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-04/PHL_LeadThreatIndex_20261204.pdf",
+          "source_path": "2026-12-04/PHL_LeadThreatIndex_20261204.pdf",
+          "source_blob_sha": "251871378da93b35f3813c494976a7b09f0307d6"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-04/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+          "source_path": "2026-12-04/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+          "source_blob_sha": "fe397edd67fe16408ab42fef7252b92fd7237ea2"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-04/index.html",
+      "source_commit": "d0388496e14d1d9e3207a4e3a4922ddc3faaefc0",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-04/PHL/TipSheet_PHL_20261204.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-04/PHL/TipSheet_PHL_20261204.html",
+          "public_path": "samples/2026-12-04/PHL/TipSheet_PHL_20261204.html",
+          "source_path": "2026-12-04/TipSheet_PHL_20261204.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-04/TipSheet_PHL_20261204.html",
+          "source_blob_sha": "e2a4a65f0580852daab76aa5b6a65860a47effa3",
+          "sha256": "49d42e9bcb4d50b746b983c4572fedb2fe6cc007f784a30462ad42a0b4c735db"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-04/PHL/PHL_LeadThreatIndex_20261204.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-04/PHL/PHL_LeadThreatIndex_20261204.pdf",
+          "public_path": "samples/2026-12-04/PHL/PHL_LeadThreatIndex_20261204.pdf",
+          "source_path": "2026-12-04/PHL_LeadThreatIndex_20261204.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-04/PHL_LeadThreatIndex_20261204.pdf",
+          "source_blob_sha": "251871378da93b35f3813c494976a7b09f0307d6",
+          "sha256": "0f51a80cf53ca7674d4654188df8b5476386712ca1204c4a813939bdc885adfa"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-04/PHL/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-04/PHL/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+          "public_path": "samples/2026-12-04/PHL/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+          "source_path": "2026-12-04/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-04/Racecards_Intelligence_Report_20261204_Readable_v18_PHL.pdf",
+          "source_blob_sha": "fe397edd67fe16408ab42fef7252b92fd7237ea2",
+          "sha256": "4ea312e749c726dee498d59ebbf8a7c7a498cf86e661a3e60e514de5e52c5c3a"
+        }
+      ]
     }
   }
 }
