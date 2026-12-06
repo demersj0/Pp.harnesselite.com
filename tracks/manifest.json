@@ -1829,6 +1829,11 @@
         "path": "tracks/CUMB/20261205-CUMB-teasertip.html",
         "date": "2026-12-05",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/CUMB/20261206-CUMB-teasertip.html",
+        "date": "2026-12-06",
+        "label": "Teaser Tip"
       }
     ],
     "DD": [
@@ -2407,6 +2412,11 @@
       {
         "path": "tracks/DEP/20261130-DEP-teasertip.html",
         "date": "2026-11-30",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DEP/20261206-DEP-teasertip.html",
+        "date": "2026-12-06",
         "label": "Teaser Tip"
       }
     ],
@@ -3118,6 +3128,11 @@
       {
         "path": "tracks/FLMD/20261203-FLMD-teasertip.html",
         "date": "2026-12-03",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/FLMD/20261206-FLMD-teasertip.html",
+        "date": "2026-12-06",
         "label": "Teaser Tip"
       }
     ],
@@ -7283,6 +7298,11 @@
         "path": "tracks/NFLD/20261205-NFLD-teasertip.html",
         "date": "2026-12-05",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/NFLD/20261206-NFLD-teasertip.html",
+        "date": "2026-12-06",
+        "label": "Teaser Tip"
       }
     ],
     "NTSD": [
@@ -8187,6 +8207,11 @@
       {
         "path": "tracks/PHL/20261204-PHL-teasertip.html",
         "date": "2026-12-04",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/PHL/20261206-PHL-teasertip.html",
+        "date": "2026-12-06",
         "label": "Teaser Tip"
       }
     ],
@@ -9309,6 +9334,11 @@
       {
         "path": "tracks/STGA/20261205-STGA-teasertip.html",
         "date": "2026-12-05",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/STGA/20261206-STGA-teasertip.html",
+        "date": "2026-12-06",
         "label": "Teaser Tip"
       }
     ],
@@ -10618,6 +10648,11 @@
       {
         "path": "tracks/WBSB/20261205-WBSB-teasertip.html",
         "date": "2026-12-05",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/WBSB/20261206-WBSB-teasertip.html",
+        "date": "2026-12-06",
         "label": "Teaser Tip"
       }
     ],
