@@ -2365,6 +2365,21 @@
         "label": "Tip Sheet"
       },
       {
+        "path": "samples/2026-12-07/DEP/DEP_LeadThreatIndex_20261207.pdf",
+        "date": "2026-12-07",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
+        "path": "samples/2026-12-07/DEP/Racecards_Intelligence_Report_20261207_Readable_v18_DEP.pdf",
+        "date": "2026-12-07",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-12-07/DEP/TipSheet_DEP_20261207.html",
+        "date": "2026-12-07",
+        "label": "Tip Sheet"
+      },
+      {
         "path": "tracks/DEP/20261018-DEP-teasertip.html",
         "date": "2026-10-18",
         "label": "Teaser Tip"
