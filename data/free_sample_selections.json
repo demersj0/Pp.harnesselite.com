@@ -2241,6 +2241,65 @@
           "sha256": "91ef1b02cd8333e82bf55a41184b8af179cb78f5ba557b6f9a9ca14086e7a2cc"
         }
       ]
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "track": "DTN",
+      "track_name": "Dayton Raceway",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-10/TipSheet_DTN_20261210.html",
+          "source_path": "2026-12-10/TipSheet_DTN_20261210.html",
+          "source_blob_sha": "8132fdbd40fb1c7d137bd8c462f511921d4cfa87"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-10/DTN_LeadThreatIndex_20261210.pdf",
+          "source_path": "2026-12-10/DTN_LeadThreatIndex_20261210.pdf",
+          "source_blob_sha": "ec96cb81282f6c934b63d2fde0bb0e73d423d91d"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-10/Racecards_Intelligence_Report_20261210_Readable_v18_DTN.pdf",
+          "source_path": "2026-12-10/Racecards_Intelligence_Report_20261210_Readable_v18_DTN.pdf",
+          "source_blob_sha": "4c273a017219a2e9919c80fe3bcbac0236859170"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-10/index.html",
+      "source_commit": "45aaa4da4abbcc866cd8f1dbd971de2c0f59301c",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-10/DTN/TipSheet_DTN_20261210.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-10/DTN/TipSheet_DTN_20261210.html",
+          "public_path": "samples/2026-12-10/DTN/TipSheet_DTN_20261210.html",
+          "source_path": "2026-12-10/TipSheet_DTN_20261210.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-10/TipSheet_DTN_20261210.html",
+          "source_blob_sha": "8132fdbd40fb1c7d137bd8c462f511921d4cfa87",
+          "sha256": "f0573cd0683cc66825e6ac9e96886cbb10188034332048583a1307a54e742373"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-10/DTN/DTN_LeadThreatIndex_20261210.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-10/DTN/DTN_LeadThreatIndex_20261210.pdf",
+          "public_path": "samples/2026-12-10/DTN/DTN_LeadThreatIndex_20261210.pdf",
+          "source_path": "2026-12-10/DTN_LeadThreatIndex_20261210.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-10/DTN_LeadThreatIndex_20261210.pdf",
+          "source_blob_sha": "ec96cb81282f6c934b63d2fde0bb0e73d423d91d",
+          "sha256": "02dbcc831af143a61ab79aa89a76787e7490d6d98f1ed0fb1e727792a9a3b90c"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-10/DTN/Racecards_Intelligence_Report_20261210_Readable_v18_DTN.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-10/DTN/Racecards_Intelligence_Report_20261210_Readable_v18_DTN.pdf",
+          "public_path": "samples/2026-12-10/DTN/Racecards_Intelligence_Report_20261210_Readable_v18_DTN.pdf",
+          "source_path": "2026-12-10/Racecards_Intelligence_Report_20261210_Readable_v18_DTN.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-10/Racecards_Intelligence_Report_20261210_Readable_v18_DTN.pdf",
+          "source_blob_sha": "4c273a017219a2e9919c80fe3bcbac0236859170",
+          "sha256": "1acf24e7250320e13e74baf9b63e08bb76a9fcbb02f4c2eed6b8ff61102c2db0"
+        }
+      ]
     }
   }
 }
