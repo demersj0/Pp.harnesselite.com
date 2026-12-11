@@ -3,7 +3,7 @@
   "status": "ready",
   "track": "MEA",
   "source_index": "https://odds.harnesselite.com/2026-12-11/index.html",
-  "source_method": "verified_current_day_files",
+  "source_method": "regular_index",
   "public_access": true,
   "published_reports": 3
 }
