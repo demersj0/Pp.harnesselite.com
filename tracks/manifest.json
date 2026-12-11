@@ -1672,6 +1672,11 @@
         "path": "tracks/CNML/20261205-CNML-teasertip.html",
         "date": "2026-12-05",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/CNML/20261211-CNML-teasertip.html",
+        "date": "2026-12-11",
+        "label": "Teaser Tip"
       }
     ],
     "CUMB": [
@@ -1858,6 +1863,11 @@
       {
         "path": "tracks/CUMB/20261206-CUMB-teasertip.html",
         "date": "2026-12-06",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/CUMB/20261211-CUMB-teasertip.html",
+        "date": "2026-12-11",
         "label": "Teaser Tip"
       }
     ],
@@ -2846,6 +2856,11 @@
       {
         "path": "tracks/DTN/20261210-DTN-teasertip.html",
         "date": "2026-12-10",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DTN/20261211-DTN-teasertip.html",
+        "date": "2026-12-11",
         "label": "Teaser Tip"
       }
     ],
@@ -4676,6 +4691,11 @@
         "path": "tracks/LON/20261208-LON-teasertip.html",
         "date": "2026-12-08",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/LON/20261211-LON-teasertip.html",
+        "date": "2026-12-11",
+        "label": "Teaser Tip"
       }
     ],
     "LOOP": [
@@ -5159,6 +5179,11 @@
       {
         "path": "tracks/M/20261210-M-teasertip.html",
         "date": "2026-12-10",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/M/20261211-M-teasertip.html",
+        "date": "2026-12-11",
         "label": "Teaser Tip"
       }
     ],
@@ -5846,6 +5871,11 @@
       {
         "path": "tracks/MEA/20261210-MEA-teasertip.html",
         "date": "2026-12-10",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MEA/20261211-MEA-teasertip.html",
+        "date": "2026-12-11",
         "label": "Teaser Tip"
       }
     ],
@@ -8408,6 +8438,11 @@
         "path": "tracks/PHL/20261210-PHL-teasertip.html",
         "date": "2026-12-10",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/PHL/20261211-PHL-teasertip.html",
+        "date": "2026-12-11",
+        "label": "Teaser Tip"
       }
     ],
     "PRC": [
@@ -10869,6 +10904,11 @@
         "path": "tracks/WBSB/20261207-WBSB-teasertip.html",
         "date": "2026-12-07",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/WBSB/20261211-WBSB-teasertip.html",
+        "date": "2026-12-11",
+        "label": "Teaser Tip"
       }
     ],
     "WDSTK": [
@@ -11521,6 +11561,11 @@
       {
         "path": "tracks/YR/20261210-YR-teasertip.html",
         "date": "2026-12-10",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/YR/20261211-YR-teasertip.html",
+        "date": "2026-12-11",
         "label": "Teaser Tip"
       }
     ]
