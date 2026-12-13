@@ -2418,6 +2418,65 @@
           "sha256": "ff9979b971fb465e361865d6d0c19ace14ae963a1815c408ab6254fba4614df5"
         }
       ]
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "track": "WBSB",
+      "track_name": "Woodbine Mohawk Park",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-13/TipSheet_WBSB_20261213.html",
+          "source_path": "2026-12-13/TipSheet_WBSB_20261213.html",
+          "source_blob_sha": "4f87484b749c7589f2f5205a3de765468f907eff"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-13/WBSB_LeadThreatIndex_20261213.pdf",
+          "source_path": "2026-12-13/WBSB_LeadThreatIndex_20261213.pdf",
+          "source_blob_sha": "174334e4e277cbdbb34af71106084fa7da044e2b"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-13/Racecards_Intelligence_Report_20261213_Readable_v18_WBSB.pdf",
+          "source_path": "2026-12-13/Racecards_Intelligence_Report_20261213_Readable_v18_WBSB.pdf",
+          "source_blob_sha": "3771537e6336d7734e907dbc292cd940d9d7b91d"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-13/index.html",
+      "source_commit": "19560cd4485714711f7cd3f66f6269c6fd8cd676",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-13/WBSB/TipSheet_WBSB_20261213.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-13/WBSB/TipSheet_WBSB_20261213.html",
+          "public_path": "samples/2026-12-13/WBSB/TipSheet_WBSB_20261213.html",
+          "source_path": "2026-12-13/TipSheet_WBSB_20261213.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-13/TipSheet_WBSB_20261213.html",
+          "source_blob_sha": "4f87484b749c7589f2f5205a3de765468f907eff",
+          "sha256": "681fc5c3a8a751fbbd6d0eef64a444b29835af54f377b1757ee173f613f0c363"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-13/WBSB/WBSB_LeadThreatIndex_20261213.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-13/WBSB/WBSB_LeadThreatIndex_20261213.pdf",
+          "public_path": "samples/2026-12-13/WBSB/WBSB_LeadThreatIndex_20261213.pdf",
+          "source_path": "2026-12-13/WBSB_LeadThreatIndex_20261213.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-13/WBSB_LeadThreatIndex_20261213.pdf",
+          "source_blob_sha": "174334e4e277cbdbb34af71106084fa7da044e2b",
+          "sha256": "16fdfbc88175f26ae149e19f39f8e0cd2fe8700ff97e54f07e47f87b8bf28dc2"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-13/WBSB/Racecards_Intelligence_Report_20261213_Readable_v18_WBSB.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-13/WBSB/Racecards_Intelligence_Report_20261213_Readable_v18_WBSB.pdf",
+          "public_path": "samples/2026-12-13/WBSB/Racecards_Intelligence_Report_20261213_Readable_v18_WBSB.pdf",
+          "source_path": "2026-12-13/Racecards_Intelligence_Report_20261213_Readable_v18_WBSB.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-13/Racecards_Intelligence_Report_20261213_Readable_v18_WBSB.pdf",
+          "source_blob_sha": "3771537e6336d7734e907dbc292cd940d9d7b91d",
+          "sha256": "f63ff1c21cbd96c6001ed26a032f050f3e531ed08056edb2604c75fdadd96b9c"
+        }
+      ]
     }
   }
 }
