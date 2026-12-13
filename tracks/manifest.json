@@ -2426,6 +2426,11 @@
         "path": "tracks/DD/20261210-DD-teasertip.html",
         "date": "2026-12-10",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DD/20261214-DD-teasertip.html",
+        "date": "2026-12-14",
+        "label": "Teaser Tip"
       }
     ],
     "DEP": [
@@ -2537,6 +2542,11 @@
       {
         "path": "tracks/DEP/20261213-DEP-teasertip.html",
         "date": "2026-12-13",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DEP/20261214-DEP-teasertip.html",
+        "date": "2026-12-14",
         "label": "Teaser Tip"
       }
     ],
@@ -4751,6 +4761,11 @@
         "path": "tracks/LON/20261211-LON-teasertip.html",
         "date": "2026-12-11",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/LON/20261214-LON-teasertip.html",
+        "date": "2026-12-14",
+        "label": "Teaser Tip"
       }
     ],
     "LOOP": [
@@ -6593,6 +6608,11 @@
       {
         "path": "tracks/MR/20261210-MR-teasertip.html",
         "date": "2026-12-10",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MR/20261214-MR-teasertip.html",
+        "date": "2026-12-14",
         "label": "Teaser Tip"
       }
     ],
@@ -9107,6 +9127,11 @@
         "path": "tracks/RCR/20261210-RCR-teasertip.html",
         "date": "2026-12-10",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/RCR/20261214-RCR-teasertip.html",
+        "date": "2026-12-14",
+        "label": "Teaser Tip"
       }
     ],
     "RIDC": [
@@ -11029,6 +11054,11 @@
         "path": "tracks/WBSB/20261213-WBSB-teasertip.html",
         "date": "2026-12-13",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/WBSB/20261214-WBSB-teasertip.html",
+        "date": "2026-12-14",
+        "label": "Teaser Tip"
       }
     ],
     "WDSTK": [
@@ -11691,6 +11721,11 @@
       {
         "path": "tracks/YR/20261212-YR-teasertip.html",
         "date": "2026-12-12",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/YR/20261214-YR-teasertip.html",
+        "date": "2026-12-14",
         "label": "Teaser Tip"
       }
     ]
