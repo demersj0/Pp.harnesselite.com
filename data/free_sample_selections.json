@@ -2477,6 +2477,65 @@
           "sha256": "f63ff1c21cbd96c6001ed26a032f050f3e531ed08056edb2604c75fdadd96b9c"
         }
       ]
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "track": "DD",
+      "track_name": "DD",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-14/TipSheet_DD_20261214.html",
+          "source_path": "2026-12-14/TipSheet_DD_20261214.html",
+          "source_blob_sha": "c032d795470747e2bfc3cc1cd63b55ef51374d72"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-14/DD_LeadThreatIndex_20261214.pdf",
+          "source_path": "2026-12-14/DD_LeadThreatIndex_20261214.pdf",
+          "source_blob_sha": "75921b8633a833f0fcb78d2c94d057c1d991ff26"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-14/Racecards_Intelligence_Report_20261214_Readable_v18_DD.pdf",
+          "source_path": "2026-12-14/Racecards_Intelligence_Report_20261214_Readable_v18_DD.pdf",
+          "source_blob_sha": "ab59b58b402a0f72e190361e2406a68f1497fcb7"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-14/index.html",
+      "source_commit": "25ca11c1cc7d7f5e245cee5e4cf325850c1bab41",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-14/DD/TipSheet_DD_20261214.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-14/DD/TipSheet_DD_20261214.html",
+          "public_path": "samples/2026-12-14/DD/TipSheet_DD_20261214.html",
+          "source_path": "2026-12-14/TipSheet_DD_20261214.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-14/TipSheet_DD_20261214.html",
+          "source_blob_sha": "c032d795470747e2bfc3cc1cd63b55ef51374d72",
+          "sha256": "604e503432ab1d2b2e80234e56249adb4570706a8858b5cccb104a7d7a500c37"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-14/DD/DD_LeadThreatIndex_20261214.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-14/DD/DD_LeadThreatIndex_20261214.pdf",
+          "public_path": "samples/2026-12-14/DD/DD_LeadThreatIndex_20261214.pdf",
+          "source_path": "2026-12-14/DD_LeadThreatIndex_20261214.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-14/DD_LeadThreatIndex_20261214.pdf",
+          "source_blob_sha": "75921b8633a833f0fcb78d2c94d057c1d991ff26",
+          "sha256": "847c860a42abe3eaaa53337b4da5276032696588135b819c713ec74eade6b9ac"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-14/DD/Racecards_Intelligence_Report_20261214_Readable_v18_DD.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-14/DD/Racecards_Intelligence_Report_20261214_Readable_v18_DD.pdf",
+          "public_path": "samples/2026-12-14/DD/Racecards_Intelligence_Report_20261214_Readable_v18_DD.pdf",
+          "source_path": "2026-12-14/Racecards_Intelligence_Report_20261214_Readable_v18_DD.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-14/Racecards_Intelligence_Report_20261214_Readable_v18_DD.pdf",
+          "source_blob_sha": "ab59b58b402a0f72e190361e2406a68f1497fcb7",
+          "sha256": "e736d37cb19d8a1970b13b857bab3a009a93ea21ba10bb0cee8522c2e49c5e30"
+        }
+      ]
     }
   }
 }
