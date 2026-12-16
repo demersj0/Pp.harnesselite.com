@@ -6531,6 +6531,21 @@
         "label": "Tip Sheet"
       },
       {
+        "path": "samples/2026-12-16/MR/MR_LeadThreatIndex_20261216.pdf",
+        "date": "2026-12-16",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
+        "path": "samples/2026-12-16/MR/Racecards_Intelligence_Report_20261216_Readable_v18_MR.pdf",
+        "date": "2026-12-16",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-12-16/MR/TipSheet_MR_20261216.html",
+        "date": "2026-12-16",
+        "label": "Tip Sheet"
+      },
+      {
         "path": "tracks/MR/20261015-MR-teasertip.html",
         "date": "2026-10-15",
         "label": "Teaser Tip"
