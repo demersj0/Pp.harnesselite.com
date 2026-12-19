@@ -802,6 +802,11 @@
         "path": "tracks/BTVA/20261216-BTVA-teasertip.html",
         "date": "2026-12-16",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/BTVA/20261219-BTVA-teasertip.html",
+        "date": "2026-12-19",
+        "label": "Teaser Tip"
       }
     ],
     "CBRN": [
@@ -1286,6 +1291,11 @@
         "path": "tracks/CHRTN/20261215-CHRTN-teasertip.html",
         "date": "2026-12-15",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/CHRTN/20261219-CHRTN-teasertip.html",
+        "date": "2026-12-19",
+        "label": "Teaser Tip"
       }
     ],
     "CLNTN": [
@@ -1736,6 +1746,11 @@
       {
         "path": "tracks/CNML/20261218-CNML-teasertip.html",
         "date": "2026-12-18",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/CNML/20261219-CNML-teasertip.html",
+        "date": "2026-12-19",
         "label": "Teaser Tip"
       }
     ],
@@ -3001,6 +3016,11 @@
       {
         "path": "tracks/DTN/20261218-DTN-teasertip.html",
         "date": "2026-12-18",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DTN/20261219-DTN-teasertip.html",
+        "date": "2026-12-19",
         "label": "Teaser Tip"
       }
     ],
@@ -5369,6 +5389,11 @@
       {
         "path": "tracks/M/20261218-M-teasertip.html",
         "date": "2026-12-18",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/M/20261219-M-teasertip.html",
+        "date": "2026-12-19",
         "label": "Teaser Tip"
       }
     ],
@@ -7812,6 +7837,11 @@
       {
         "path": "tracks/NFLD/20261216-NFLD-teasertip.html",
         "date": "2026-12-16",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/NFLD/20261219-NFLD-teasertip.html",
+        "date": "2026-12-19",
         "label": "Teaser Tip"
       }
     ],
@@ -11264,6 +11294,11 @@
         "path": "tracks/WBSB/20261218-WBSB-teasertip.html",
         "date": "2026-12-18",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/WBSB/20261219-WBSB-teasertip.html",
+        "date": "2026-12-19",
+        "label": "Teaser Tip"
       }
     ],
     "WDSTK": [
@@ -11966,6 +12001,11 @@
       {
         "path": "tracks/YR/20261218-YR-teasertip.html",
         "date": "2026-12-18",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/YR/20261219-YR-teasertip.html",
+        "date": "2026-12-19",
         "label": "Teaser Tip"
       }
     ]
