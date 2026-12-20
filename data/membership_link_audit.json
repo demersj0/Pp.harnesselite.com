@@ -1,8 +1,8 @@
 {
   "generator": "harness-membership-v1",
   "membership_url": "https://www.harnesselite.com/purchase-harness-racing-handicapping-tip-sheets-data/p/black-book-89l6j",
-  "html_pages": 1521,
-  "pages_with_membership_link": 1521,
+  "html_pages": 1525,
+  "pages_with_membership_link": 1525,
   "files": {
     "2025-12-15.index.html": "45e7ba091a871c4ea929fa993d4d978998afb869dbfbbf43e45a2c2326773696",
     "2025-12-8/index.html": "b8bc2066bae91ddc2af6f6a0f7aadd6d07b3012c601e3fcad1bab303fb590e0f",
@@ -790,7 +790,7 @@
     "archive/TipSheet_YR_20260618.html": "e66d595cd32228939136893c8e8c2e137c30aa5c2cd8df60779587afd3748cf0",
     "archive/TipSheet_YR_20260619.html": "ff70255ff69bf8fb8dda43c3a0f343083f58c9d214a7467a81b173fae7efcc2f",
     "archive/index.html": "d07beca813aad76699abc449065d148d0b7a989d762acd756514bb452588df47",
-    "index.html": "b9c4a6d59707c864ba32afdaf6fc764587489986f11b2daf0e4c8eb2ff222c2e",
+    "index.html": "60e934a64d3ad695e6af74414897d79b8a73473a07e03ae34d4aebf9716717e8",
     "samples/2026-11-01/TRRVS/TipSheet_TRRVS_20261101.html": "5b9de76f290e71a4fe57a14ee37d3cdbba44d5dc39c1bddb4ad23f19c36700ca",
     "samples/2026-11-02/PRC/TipSheet_PRC_20261102.html": "19d8678353fd93a6f790c79b5092e24d6a5e7b6c6fe03a3d3c44dbccb3e4541c",
     "samples/2026-11-04/NFLD/TipSheet_NFLD_20261104.html": "437d4e91912b8f9330f5e599aa706800af214d25ab6e602bfd69d8fb23110848",
@@ -1073,7 +1073,8 @@
     "tracks/FLMD/20261213-FLMD-teasertip.html": "cdc6fa8f0fb7473fd95fde27f3154259228285d1c2552b810f090b3c99472155",
     "tracks/FLMD/20261216-FLMD-teasertip.html": "98b5c3b5486dc5cc3f653661b653ee13a2c2e881ae1bb5036fe324fa4a2d4ca3",
     "tracks/FLMD/20261217-FLMD-teasertip.html": "602517e4efb0b4936fefc55208ccdd05704511672e21e16f08455d11f6d877f1",
-    "tracks/FLMD/index.html": "79b858bcd5741752b31a1cdbf5d3c564779b550c70b618d9c3907f05b9bd526c",
+    "tracks/FLMD/20261220-FLMD-teasertip.html": "abd93f31c6a95cf4f22a0a063e79a60e432b2ff1d6ff67611a79ed4a56eecabe",
+    "tracks/FLMD/index.html": "0b4adb5067feb1928b2abe0e8584e7eeefdc1c0ee09e520d1292f6ac9fc294d6",
     "tracks/GEOD/index.html": "01bfafafe1acab5b72b602210de818ea5d3ae897f912e4e4333b88dbaabaed7a",
     "tracks/GRVR/index.html": "cc64df9de32a704ec46aab70285b30c89c4fd11b9e6fcd9b0f0776ab00248c59",
     "tracks/HAR/20261019-HAR-teasertip.html": "4ca1a0d4cae50360022c33ede3b9edb275f84754d0c86374028e271e3dbe8c24",
@@ -1269,7 +1270,8 @@
     "tracks/NFLD/20261215-NFLD-teasertip.html": "7852b4881d5ad0d60042718b0ad828234306bcd65c563de5d83a45a753627799",
     "tracks/NFLD/20261216-NFLD-teasertip.html": "cbffd5eb66631425b7667d54cdff99cd595db552a995d75d173c0df00847ad82",
     "tracks/NFLD/20261219-NFLD-teasertip.html": "ab05c2de82a3a32fd0ac1ce52c465e10e7b7e2804c4559279ff43dc0e16053f3",
-    "tracks/NFLD/index.html": "b2e2094e937f7215849a9ff022ee785cbb70add332df46ab7869b728319c0c95",
+    "tracks/NFLD/20261220-NFLD-teasertip.html": "1045baa6c5bf7479c59cdd11e2b19af503a942b843d62d584fe28facb5883eee",
+    "tracks/NFLD/index.html": "ae047cbe1bf948217b691408de42dfad45acdc1a5a2728bfe64327d9deea0f4e",
     "tracks/NTSD/20261017-NTSD-teasertip.html": "d4b54eefc8becbe750356dfa2ba9ccb04ff18664cad2aa1904bc27739ecafa8d",
     "tracks/NTSD/20261024-NTSD-teasertip.html": "32c7c5829dc5b3a1a08c18dd25f490a7b5b45bb92fcc1a9f4750bd46e36cd4d3",
     "tracks/NTSD/20261101-NTSD-teasertip.html": "b67668b8891b1c63c725a51d1a539037ecd12f455c9f3277cdeeacbe4e7416d2",
@@ -1323,7 +1325,8 @@
     "tracks/PHL/20261213-PHL-teasertip.html": "27b926b308bc6004c51e6444752e6a4a76bb6645fb17bd27b38527b70d9d6531",
     "tracks/PHL/20261217-PHL-teasertip.html": "3707a11ad894671893cefb3206c9aea305ec460a56131917614a486a5818aca6",
     "tracks/PHL/20261218-PHL-teasertip.html": "6679a27e6493cd6588ec197be36e17f4c60642ef550a525486f0942c73ae85e1",
-    "tracks/PHL/index.html": "a735451d7bad6d4048982e6556a1de575bad0e5f7f27c422539ecbe906013ba9",
+    "tracks/PHL/20261220-PHL-teasertip.html": "666f4b62f4e2f5d5e4913947769cecd5c48e40d2fde33840265c25cb0360b3a6",
+    "tracks/PHL/index.html": "5f1b280731e508309608b75d74c8abe3763c2f76eab2d9627e6ae9b1b607382b",
     "tracks/PRC/20261015-PRC-teasertip.html": "3ccced0783d3124d90f1a999b8ee81dd6cb55e36789f884143be94aa0ecc7644",
     "tracks/PRC/20261016-PRC-teasertip.html": "4fc628a3abdc940423046c6cb54757e9479d35a75d74b6230afc2037da48f720",
     "tracks/PRC/20261019-PRC-teasertip.html": "cd8f03e0488f5ded7180a4a9ee93b2e355d12685e079e77cabf62b4719c18494",
@@ -1463,7 +1466,8 @@
     "tracks/WBSB/20261214-WBSB-teasertip.html": "f5a3a4f6d88de8712a55b2ab5b5c6211d94877a4796a8f8da9af61317912aa8e",
     "tracks/WBSB/20261218-WBSB-teasertip.html": "1eff63b25d3711da74c4297177fab1dc2002d319def51e8fe3d7a139d29a07f7",
     "tracks/WBSB/20261219-WBSB-teasertip.html": "71e4df15ec55a819e20ee40912935fd88ffc63e0bb55c221f97d710384e2c105",
-    "tracks/WBSB/index.html": "68236a515f16b5df11dab458a31cfda1bdcbe5d3b6156526a63ef7379901c675",
+    "tracks/WBSB/20261220-WBSB-teasertip.html": "eaed8254094869bb90e19f8744be2f11352cdd05952727b012554616da825b14",
+    "tracks/WBSB/index.html": "3238fe5ae799fb4aa6bb5566854c33d6ded275cc338c7ee31835ae4a1dc9c987",
     "tracks/WDSTK/20261017-WDSTK-teasertip.html": "a2e2450b81a87a1ee0665fb3fc915128e71f9aaa3717371a353054447b091644",
     "tracks/WDSTK/20261018-WDSTK-teasertip.html": "56e6d101db83781ff7dc11b7dd5e0b6a7a32012da3782d1bc7a8480db5c2f8d1",
     "tracks/WDSTK/20261024-WDSTK-teasertip.html": "6b8f685420b0f4065d9b00e9a2f30b21ad2ae22231355c7b0dfcdbb731959a25",
@@ -1524,6 +1528,6 @@
     "tracks/YR/20261218-YR-teasertip.html": "7801986ea27c2be91763962daa5f825679706c78207f05acbdb1973a5e99d4f4",
     "tracks/YR/20261219-YR-teasertip.html": "0fba9d77a10816d8a05ab5d58756a5e375bb6fb54ee81529355cedaf2843dfa1",
     "tracks/YR/index.html": "dcbea244eb7c9300dbee7d5d2537aba1e89a9d4eee55c31923aec62ca175df3c",
-    "tracks/index.html": "ee2bf90f0b81718a3955ea30ddc9afbff891c1f225f69336e3a990db4ddd13e5"
+    "tracks/index.html": "d1a1aa37bf6da73d110174d2e5a7fc3e9a6d113516c72c0e969acf461d3f0a83"
   }
 }
