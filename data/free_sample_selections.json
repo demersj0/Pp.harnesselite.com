@@ -2831,6 +2831,65 @@
           "sha256": "1d4b4997724797e11e77780501f624bef94bac81787a244a6a54bc2d5cadc524"
         }
       ]
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "track": "MR",
+      "track_name": "Monticello Raceway",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-21/TipSheet_MR_20261221.html",
+          "source_path": "2026-12-21/TipSheet_MR_20261221.html",
+          "source_blob_sha": "1ee9c0a874d1b32085b0d9f9895fc7db7f6ea7f9"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-21/MR_LeadThreatIndex_20261221.pdf",
+          "source_path": "2026-12-21/MR_LeadThreatIndex_20261221.pdf",
+          "source_blob_sha": "0c2b6cc96277fd705fa6bd5772b2aa624d5f5ada"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-21/Racecards_Intelligence_Report_20261221_Readable_v18_MR.pdf",
+          "source_path": "2026-12-21/Racecards_Intelligence_Report_20261221_Readable_v18_MR.pdf",
+          "source_blob_sha": "30abeb0f54fa409ecd9e02d6e87a55075e9563bd"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-21/index.html",
+      "source_commit": "22692daf324c7ae1ba65357750a64495b40f524c",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-21/MR/TipSheet_MR_20261221.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-21/MR/TipSheet_MR_20261221.html",
+          "public_path": "samples/2026-12-21/MR/TipSheet_MR_20261221.html",
+          "source_path": "2026-12-21/TipSheet_MR_20261221.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-21/TipSheet_MR_20261221.html",
+          "source_blob_sha": "1ee9c0a874d1b32085b0d9f9895fc7db7f6ea7f9",
+          "sha256": "be3801a1a0a4f3a8275efdb95557b59af28989048a4064adbc5bbde5531a7fa9"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-21/MR/MR_LeadThreatIndex_20261221.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-21/MR/MR_LeadThreatIndex_20261221.pdf",
+          "public_path": "samples/2026-12-21/MR/MR_LeadThreatIndex_20261221.pdf",
+          "source_path": "2026-12-21/MR_LeadThreatIndex_20261221.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-21/MR_LeadThreatIndex_20261221.pdf",
+          "source_blob_sha": "0c2b6cc96277fd705fa6bd5772b2aa624d5f5ada",
+          "sha256": "e7c1ee18b0c27802f1230fc03eec4b565f2a31dc97f2ac02bf85218c1fd9f076"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-21/MR/Racecards_Intelligence_Report_20261221_Readable_v18_MR.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-21/MR/Racecards_Intelligence_Report_20261221_Readable_v18_MR.pdf",
+          "public_path": "samples/2026-12-21/MR/Racecards_Intelligence_Report_20261221_Readable_v18_MR.pdf",
+          "source_path": "2026-12-21/Racecards_Intelligence_Report_20261221_Readable_v18_MR.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-21/Racecards_Intelligence_Report_20261221_Readable_v18_MR.pdf",
+          "source_blob_sha": "30abeb0f54fa409ecd9e02d6e87a55075e9563bd",
+          "sha256": "e7f2f170ebf23564724f7526c7a581ee622ac48aaca000ad16a3257ab0102b95"
+        }
+      ]
     }
   }
 }
