@@ -1,9 +1,5 @@
 {
-  "date": "2026-12-21",
-  "status": "ready",
-  "track": "MR",
-  "source_index": "https://odds.harnesselite.com/2026-12-21/index.html",
-  "source_method": "regular_index",
-  "public_access": true,
-  "published_reports": 3
+  "date": "2026-12-22",
+  "status": "waiting",
+  "reason": "current_day_index_missing"
 }
