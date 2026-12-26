@@ -1193,6 +1193,21 @@
         "label": "Tip Sheet"
       },
       {
+        "path": "samples/2026-12-26/CHRTN/CHRTN_LeadThreatIndex_20261226.pdf",
+        "date": "2026-12-26",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
+        "path": "samples/2026-12-26/CHRTN/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+        "date": "2026-12-26",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-12-26/CHRTN/TipSheet_CHRTN_20261226.html",
+        "date": "2026-12-26",
+        "label": "Tip Sheet"
+      },
+      {
         "path": "tracks/CHRTN/20261015-CHRTN-teasertip.html",
         "date": "2026-10-15",
         "label": "Teaser Tip"
