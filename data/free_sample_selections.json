@@ -3067,6 +3067,65 @@
           "sha256": "7391b31a5b53be9354056db963aa7597970343ae9229ba9e65396df8c9e4c1ae"
         }
       ]
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "track": "CHRTN",
+      "track_name": "Red Shores Charlottetown",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-26/TipSheet_CHRTN_20261226.html",
+          "source_path": "2026-12-26/TipSheet_CHRTN_20261226.html",
+          "source_blob_sha": "e0fd1e15c9e6a1ec2f70424a17e2571492b27e1e"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-26/CHRTN_LeadThreatIndex_20261226.pdf",
+          "source_path": "2026-12-26/CHRTN_LeadThreatIndex_20261226.pdf",
+          "source_blob_sha": "3727dc1ea0a1d9c06cd9fa04662e90eeccf0bf84"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-26/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+          "source_path": "2026-12-26/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+          "source_blob_sha": "a442879c2ca39c223db1e6302a2bc4c532a56e7b"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-26/index.html",
+      "source_commit": "ed1db0f1faaec87eb00d68b3cd076953494fdc4c",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-26/CHRTN/TipSheet_CHRTN_20261226.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-26/CHRTN/TipSheet_CHRTN_20261226.html",
+          "public_path": "samples/2026-12-26/CHRTN/TipSheet_CHRTN_20261226.html",
+          "source_path": "2026-12-26/TipSheet_CHRTN_20261226.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-26/TipSheet_CHRTN_20261226.html",
+          "source_blob_sha": "e0fd1e15c9e6a1ec2f70424a17e2571492b27e1e",
+          "sha256": "75d01ec6c43e2c898cacfa6e103aa12d3f50b293b551a95f5e9fd1e314c63bf6"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-26/CHRTN/CHRTN_LeadThreatIndex_20261226.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-26/CHRTN/CHRTN_LeadThreatIndex_20261226.pdf",
+          "public_path": "samples/2026-12-26/CHRTN/CHRTN_LeadThreatIndex_20261226.pdf",
+          "source_path": "2026-12-26/CHRTN_LeadThreatIndex_20261226.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-26/CHRTN_LeadThreatIndex_20261226.pdf",
+          "source_blob_sha": "3727dc1ea0a1d9c06cd9fa04662e90eeccf0bf84",
+          "sha256": "fee40aab27e208797a62d0587682f64c2f7b73673e6d30b5affd501f3cb270d3"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-26/CHRTN/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-26/CHRTN/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+          "public_path": "samples/2026-12-26/CHRTN/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+          "source_path": "2026-12-26/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-26/Racecards_Intelligence_Report_20261226_Readable_v18_CHRTN.pdf",
+          "source_blob_sha": "a442879c2ca39c223db1e6302a2bc4c532a56e7b",
+          "sha256": "16ce3c404d87297d3df6548fee3b88a1f8bd13e1dbbb60eb4ee61ef4dd508aa2"
+        }
+      ]
     }
   }
 }
