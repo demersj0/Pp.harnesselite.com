@@ -11346,6 +11346,21 @@
         "label": "LeadThreatIndex\u2122"
       },
       {
+        "path": "samples/2026-12-27/WBSB/Racecards_Intelligence_Report_20261227_Readable_v18_WBSB.pdf",
+        "date": "2026-12-27",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-12-27/WBSB/TipSheet_WBSB_20261227.html",
+        "date": "2026-12-27",
+        "label": "Tip Sheet"
+      },
+      {
+        "path": "samples/2026-12-27/WBSB/WBSB_LeadThreatIndex_20261227.pdf",
+        "date": "2026-12-27",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
         "path": "tracks/WBSB/20261016-WBSB-teasertip.html",
         "date": "2026-10-16",
         "label": "Teaser Tip"
