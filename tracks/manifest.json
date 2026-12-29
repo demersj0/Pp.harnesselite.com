@@ -2536,6 +2536,11 @@
         "path": "tracks/DD/20261228-DD-teasertip.html",
         "date": "2026-12-28",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DD/20261229-DD-teasertip.html",
+        "date": "2026-12-29",
+        "label": "Teaser Tip"
       }
     ],
     "DEP": [
@@ -3096,6 +3101,11 @@
       {
         "path": "tracks/DTN/20261228-DTN-teasertip.html",
         "date": "2026-12-28",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DTN/20261229-DTN-teasertip.html",
+        "date": "2026-12-29",
         "label": "Teaser Tip"
       }
     ],
@@ -5011,6 +5021,11 @@
         "path": "tracks/LON/20261228-LON-teasertip.html",
         "date": "2026-12-28",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/LON/20261229-LON-teasertip.html",
+        "date": "2026-12-29",
+        "label": "Teaser Tip"
       }
     ],
     "LOOP": [
@@ -6282,6 +6297,11 @@
         "path": "tracks/MEA/20261226-MEA-teasertip.html",
         "date": "2026-12-26",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MEA/20261229-MEA-teasertip.html",
+        "date": "2026-12-29",
+        "label": "Teaser Tip"
       }
     ],
     "MR": [
@@ -7008,6 +7028,11 @@
       {
         "path": "tracks/MR/20261228-MR-teasertip.html",
         "date": "2026-12-28",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MR/20261229-MR-teasertip.html",
+        "date": "2026-12-29",
         "label": "Teaser Tip"
       }
     ],
@@ -8062,6 +8087,11 @@
       {
         "path": "tracks/NFLD/20261227-NFLD-teasertip.html",
         "date": "2026-12-27",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/NFLD/20261229-NFLD-teasertip.html",
+        "date": "2026-12-29",
         "label": "Teaser Tip"
       }
     ],
