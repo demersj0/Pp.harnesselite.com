@@ -3244,6 +3244,65 @@
           "sha256": "a4d25b66314f7f4c0f862097647f82b3f360fa0ac97051158ea4a9990c5f8860"
         }
       ]
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "track": "LON",
+      "track_name": "Western Fair Raceway",
+      "links": [
+        {
+          "label": "Tip Sheet",
+          "href": "https://odds.harnesselite.com/2026-12-29/TipSheet_LON_20261229.html",
+          "source_path": "2026-12-29/TipSheet_LON_20261229.html",
+          "source_blob_sha": "fa795c34982f5ab25ebf92c49a4eb3410bcfc309"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "https://odds.harnesselite.com/2026-12-29/LON_LeadThreatIndex_20261229.pdf",
+          "source_path": "2026-12-29/LON_LeadThreatIndex_20261229.pdf",
+          "source_blob_sha": "ddb229ef5b54f8d0da182457446aa522d33f6e06"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "https://odds.harnesselite.com/2026-12-29/Racecards_Intelligence_Report_20261229_Readable_v18_LON.pdf",
+          "source_path": "2026-12-29/Racecards_Intelligence_Report_20261229_Readable_v18_LON.pdf",
+          "source_blob_sha": "03b81b036cadbea1d287997be9cf9f6f5ae656b8"
+        }
+      ],
+      "source_index": "https://odds.harnesselite.com/2026-12-29/index.html",
+      "source_commit": "616f1bf6ed2b3a0ffffedd3f21d473d0fe3a5e5b",
+      "public_links": [
+        {
+          "label": "Tip Sheet",
+          "href": "/samples/2026-12-29/LON/TipSheet_LON_20261229.html",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-29/LON/TipSheet_LON_20261229.html",
+          "public_path": "samples/2026-12-29/LON/TipSheet_LON_20261229.html",
+          "source_path": "2026-12-29/TipSheet_LON_20261229.html",
+          "source_url": "https://odds.harnesselite.com/2026-12-29/TipSheet_LON_20261229.html",
+          "source_blob_sha": "fa795c34982f5ab25ebf92c49a4eb3410bcfc309",
+          "sha256": "88a872451925106ac065da22e9bfcf43bda11e9529afbb062d63a749152c12c3"
+        },
+        {
+          "label": "LeadThreatIndex™",
+          "href": "/samples/2026-12-29/LON/LON_LeadThreatIndex_20261229.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-29/LON/LON_LeadThreatIndex_20261229.pdf",
+          "public_path": "samples/2026-12-29/LON/LON_LeadThreatIndex_20261229.pdf",
+          "source_path": "2026-12-29/LON_LeadThreatIndex_20261229.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-29/LON_LeadThreatIndex_20261229.pdf",
+          "source_blob_sha": "ddb229ef5b54f8d0da182457446aa522d33f6e06",
+          "sha256": "a250c1113e50d12ab9fe531d52e3d7d2def0f3ff74ab242494a4b8665229af91"
+        },
+        {
+          "label": "Racecards Intelligence™",
+          "href": "/samples/2026-12-29/LON/Racecards_Intelligence_Report_20261229_Readable_v18_LON.pdf",
+          "public_url": "https://pp.harnesselite.com/samples/2026-12-29/LON/Racecards_Intelligence_Report_20261229_Readable_v18_LON.pdf",
+          "public_path": "samples/2026-12-29/LON/Racecards_Intelligence_Report_20261229_Readable_v18_LON.pdf",
+          "source_path": "2026-12-29/Racecards_Intelligence_Report_20261229_Readable_v18_LON.pdf",
+          "source_url": "https://odds.harnesselite.com/2026-12-29/Racecards_Intelligence_Report_20261229_Readable_v18_LON.pdf",
+          "source_blob_sha": "03b81b036cadbea1d287997be9cf9f6f5ae656b8",
+          "sha256": "d4fc5f64a16b2fd949012eee1cd3ea23bf50423ec410a26f77e52cb57f322e97"
+        }
+      ]
     }
   }
 }
