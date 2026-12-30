@@ -2541,6 +2541,11 @@
         "path": "tracks/DD/20261229-DD-teasertip.html",
         "date": "2026-12-29",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DD/20261230-DD-teasertip.html",
+        "date": "2026-12-30",
+        "label": "Teaser Tip"
       }
     ],
     "DEP": [
@@ -3107,6 +3112,11 @@
         "path": "tracks/DTN/20261229-DTN-teasertip.html",
         "date": "2026-12-29",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/DTN/20261230-DTN-teasertip.html",
+        "date": "2026-12-30",
+        "label": "Teaser Tip"
       }
     ],
     "FLMD": [
@@ -3538,6 +3548,11 @@
       {
         "path": "tracks/FLMD/20261227-FLMD-teasertip.html",
         "date": "2026-12-27",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/FLMD/20261230-FLMD-teasertip.html",
+        "date": "2026-12-30",
         "label": "Teaser Tip"
       }
     ],
@@ -6317,6 +6332,11 @@
         "path": "tracks/MEA/20261229-MEA-teasertip.html",
         "date": "2026-12-29",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MEA/20261230-MEA-teasertip.html",
+        "date": "2026-12-30",
+        "label": "Teaser Tip"
       }
     ],
     "MR": [
@@ -7048,6 +7068,11 @@
       {
         "path": "tracks/MR/20261229-MR-teasertip.html",
         "date": "2026-12-29",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/MR/20261230-MR-teasertip.html",
+        "date": "2026-12-30",
         "label": "Teaser Tip"
       }
     ],
@@ -8108,6 +8133,11 @@
         "path": "tracks/NFLD/20261229-NFLD-teasertip.html",
         "date": "2026-12-29",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/NFLD/20261230-NFLD-teasertip.html",
+        "date": "2026-12-30",
+        "label": "Teaser Tip"
       }
     ],
     "NTSD": [
@@ -9092,6 +9122,11 @@
       {
         "path": "tracks/PHL/20261227-PHL-teasertip.html",
         "date": "2026-12-27",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/PHL/20261230-PHL-teasertip.html",
+        "date": "2026-12-30",
         "label": "Teaser Tip"
       }
     ],
