@@ -4923,6 +4923,21 @@
         "label": "Tip Sheet"
       },
       {
+        "path": "samples/2026-12-31/LON/LON_LeadThreatIndex_20261231.pdf",
+        "date": "2026-12-31",
+        "label": "LeadThreatIndex\u2122"
+      },
+      {
+        "path": "samples/2026-12-31/LON/Racecards_Intelligence_Report_20261231_Readable_v18_LON.pdf",
+        "date": "2026-12-31",
+        "label": "Racecards Intelligence\u2122"
+      },
+      {
+        "path": "samples/2026-12-31/LON/TipSheet_LON_20261231.html",
+        "date": "2026-12-31",
+        "label": "Tip Sheet"
+      },
+      {
         "path": "tracks/LON/20261016-LON-teasertip.html",
         "date": "2026-10-16",
         "label": "Teaser Tip"
