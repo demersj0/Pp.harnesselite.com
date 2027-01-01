@@ -5106,6 +5106,11 @@
         "path": "tracks/LON/20261231-LON-teasertip.html",
         "date": "2026-12-31",
         "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/LON/20270101-LON-teasertip.html",
+        "date": "2027-01-01",
+        "label": "Teaser Tip"
       }
     ],
     "LOOP": [
@@ -8192,6 +8197,11 @@
       {
         "path": "tracks/NFLD/20261230-NFLD-teasertip.html",
         "date": "2026-12-30",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/NFLD/20270101-NFLD-teasertip.html",
+        "date": "2027-01-01",
         "label": "Teaser Tip"
       }
     ],
@@ -11748,6 +11758,11 @@
       {
         "path": "tracks/WBSB/20261228-WBSB-teasertip.html",
         "date": "2026-12-28",
+        "label": "Teaser Tip"
+      },
+      {
+        "path": "tracks/WBSB/20270101-WBSB-teasertip.html",
+        "date": "2027-01-01",
         "label": "Teaser Tip"
       }
     ],
